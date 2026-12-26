@@ -1,6 +1,6 @@
 cask "notchamic" do
-  version "1.0.0"
-  sha256 "baf0ea31149d5a257870658052b0434b0d56084f9cee9ff73cb67b45e38a631d"
+  version "1.0.1"
+  sha256 "6aac61172649d5d8ecf6187287495b2390995c453e99debf6ac4c4327175d639"
 
   url "https://github.com/rifatwahid/notchamic/releases/download/v#{version}/Notchamic-#{version}.dmg"
   name "Notchamic"
@@ -28,5 +28,8 @@ cask "notchamic" do
     Notchamic is not notarized by Apple, so macOS blocks it the first time.
     Open it once, then go to System Settings > Privacy & Security,
     scroll down and click "Open Anyway".
+
+    It has no Dock or menu bar icon at first: rest the pointer on the notch,
+    or on the middle of the top edge of the screen.
   EOS
 end
