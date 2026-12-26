@@ -1,6 +1,6 @@
 cask "notchamic" do
-  version "1.0.1"
-  sha256 "6aac61172649d5d8ecf6187287495b2390995c453e99debf6ac4c4327175d639"
+  version "1.0.2"
+  sha256 "ace0026fc1e88c4d89bc4858dc5ebc2147f10c812a159990db0e8b9625d5ba1b"
 
   url "https://github.com/rifatwahid/notchamic/releases/download/v#{version}/Notchamic-#{version}.dmg"
   name "Notchamic"
@@ -12,6 +12,7 @@ cask "notchamic" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "Notchamic.app"
@@ -20,8 +21,12 @@ cask "notchamic" do
 
   zap trash: [
     "~/Library/Caches/com.notchamic.app",
+    "~/Library/Caches/com.notchamic.app.sparkle",
+    "~/Library/Caches/com.notchamic.updater",
     "~/Library/HTTPStorages/com.notchamic.app",
+    "~/Library/HTTPStorages/com.notchamic.updater",
     "~/Library/Preferences/com.notchamic.app.plist",
+    "~/Library/Preferences/com.notchamic.updater.plist",
   ]
 
   caveats <<~EOS
