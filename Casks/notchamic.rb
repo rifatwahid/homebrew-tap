@@ -1,8 +1,8 @@
 cask "notchamic" do
-  version "1.0.2"
-  sha256 "ace0026fc1e88c4d89bc4858dc5ebc2147f10c812a159990db0e8b9625d5ba1b"
+  version "1.0.3"
+  sha256 "17786cfa1337106863e9c7b68a928c81732c16479fd142fc3bee1b957e725492"
 
-  url "https://github.com/rifatwahid/notchamic/releases/download/v#{version}/Notchamic-#{version}.dmg"
+  url "https://github.com/rifatwahid/notchamic/releases/download/v#{version}/Notchamic.dmg"
   name "Notchamic"
   desc "Dashboard for the notch or Dynamic Island"
   homepage "https://rifatwahid.github.io/notchamic/"
