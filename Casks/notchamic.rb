@@ -1,6 +1,6 @@
 cask "notchamic" do
-  version "1.0.3"
-  sha256 "17786cfa1337106863e9c7b68a928c81732c16479fd142fc3bee1b957e725492"
+  version "1.0.4"
+  sha256 "18b98de6af3382e173fba2c7223f7d855c829dadbfe2a8a697c3ce0bc77ae578"
 
   url "https://github.com/rifatwahid/notchamic/releases/download/v#{version}/Notchamic.dmg"
   name "Notchamic"
