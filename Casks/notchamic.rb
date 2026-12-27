@@ -17,6 +17,13 @@ cask "notchamic" do
 
   app "Notchamic.app"
 
+  # Notchamic is not notarized by Apple, and macOS would block its first start. Homebrew has already
+  # compared the download with the checksum above, so this removes the mark that says it came from the
+  # internet. The caveats tell the user.
+  postflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{appdir}}/Notchamic.app"], must_succeed: false
+  end
+
   uninstall quit: "com.notchamic.app"
 
   zap trash: [
@@ -30,9 +37,9 @@ cask "notchamic" do
   ]
 
   caveats <<~EOS
-    Notchamic is not notarized by Apple, so macOS blocks it the first time.
-    Open it once, then go to System Settings > Privacy & Security,
-    scroll down and click "Open Anyway".
+    Notchamic is not notarized by Apple, so macOS would block its first start.
+    This installation removed that block, for Notchamic only.
+    If it is blocked anyway: System Settings > Privacy & Security > Open Anyway.
 
     It has no Dock or menu bar icon at first: rest the pointer on the notch,
     or on the middle of the top edge of the screen.
